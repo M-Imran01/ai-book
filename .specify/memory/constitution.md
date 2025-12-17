@@ -1,55 +1,47 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: N/A → 1.0.0 (initial constitution)
+- Added sections: All principles and governance sections
+- Templates requiring updates: N/A (initial creation)
+- Follow-up TODOs: None
+-->
+# AI / Spec-Driven Book Creation – Physical AI & Humanoid Robotics Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Simulation-First, Hardware-Optional
+All development and testing must begin with simulation environments before hardware deployment; Projects must be designed to work without physical hardware access; Hardware integration should be an optional extension of core functionality.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Technical Accuracy and Industry Standards
+All code examples and tutorials must use current, industry-standard technologies including ROS 2, Gazebo, Unity, and NVIDIA Isaac; Technical content must be verified and validated against actual implementations; Outdated or deprecated methods should be clearly marked or avoided.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Concept → Architecture → Code → Lab Learning Path
+All content must follow a clear progression from theoretical concepts to architectural design, implementation in code, and practical laboratory exercises; Each section must provide a clear path for students to progress through these stages; Content must be structured to support both independent study and classroom instruction.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Reproducible and Student-Friendly
+All examples and exercises must be fully reproducible with clear setup instructions; Dependencies and environment configurations must be documented and version-controlled; Content should be accessible to senior AI, Robotics, and CS students with appropriate prerequisites clearly stated.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Open Source and Community Driven
+All code and documentation must be open source and encourage community contributions; Documentation should be comprehensive enough to support both learning and contribution; Community feedback and improvements should be actively encouraged and incorporated.
 
-### [PRINCIPLE_6_NAME]
+### VI. Docusaurus-Based Documentation Standard
+All content must be structured for Docusaurus book format with proper navigation and cross-referencing; GitHub Pages deployment must be automated and reliable; Documentation should support both online reading and offline PDF generation.
 
+## Technology Stack Requirements
+- Primary platform: Docusaurus with GitHub Pages deployment
+- Simulation environments: ROS 2, Gazebo, Unity, NVIDIA Isaac
+- Target audience: Senior AI, Robotics, and CS students
+- Hardware integration: Optional, with simulation-first approach
+- Documentation: Comprehensive, with practical examples and labs
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+- Content development must follow Spec-Driven approach with clear requirements and acceptance criteria
+- All code examples must be tested in simulation environments
+- Pull requests must include both content and corresponding code/test updates
+- Review process must include technical accuracy verification
+- Automated build and deployment pipelines must be maintained
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution governs all development activities for the AI/Physical AI book project; All changes must align with the stated principles; Amendments require documentation of rationale and impact assessment; Version control must be maintained for all content and code changes.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-17 | **Last Amended**: 2025-12-17

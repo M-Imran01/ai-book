@@ -1,0 +1,180 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* Educational Robotics Course Theme */
+:root {
+  --ifm-color-primary: #1a73e8; /* Google blue for robotics/tech feel */
+  --ifm-color-primary-dark: #1557b0;
+  --ifm-color-primary-darker: #134aa6;
+  --ifm-color-primary-darkest: #0f3d87;
+  --ifm-color-primary-light: #4285f4;
+  --ifm-color-primary-lighter: #669df6;
+  --ifm-color-primary-lightest: #8ab4f8;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(26, 115, 232, 0.1);
+
+  /* Educational specific colors */
+  --edu-info: #d1ecf1;
+  --edu-info-border: #bee5eb;
+  --edu-warning: #fff3cd;
+  --edu-warning-border: #ffeaa7;
+  --edu-success: #d4edda;
+  --edu-success-border: #c3e6cb;
+  --edu-danger: #f8d7da;
+  --edu-danger-border: #f5c6cb;
+}
+
+/* Dark mode for educational theme */
+[data-theme='dark'] {
+  --ifm-color-primary: #669df6;
+  --ifm-color-primary-dark: #4285f4;
+  --ifm-color-primary-darker: #2a74f4;
+  --ifm-color-primary-darkest: #1a5fcb;
+  --ifm-color-primary-light: #8ab4f8;
+  --ifm-color-primary-lighter: #add4fb;
+  --ifm-color-primary-lightest: #d0e7fe;
+  --docusaurus-highlighted-code-line-bg: rgba(26, 115, 232, 0.3);
+
+  /* Dark mode educational colors */
+  --edu-info: #1a3c4d;
+  --edu-info-border: #2a5a7a;
+  --edu-warning: #5c4c1d;
+  --edu-warning-border: #7a6429;
+  --edu-success: #2a4d34;
+  --edu-success-border: #3a6a47;
+  --edu-danger: #5c2a2d;
+  --edu-danger-border: #7a3a3c;
+}
+
+/* Custom styling for educational elements */
+/* Code block styling for robotics/programming examples */
+.admonition code {
+  background-color: rgba(0, 0, 0, 0.1);
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+[data-theme='dark'] .admonition code {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Special styling for ROS 2 and robotics related code */
+.ros-code {
+  background-color: var(--ifm-color-emphasis-100);
+  border-left: 4px solid var(--ifm-color-primary);
+  padding: 12px;
+  font-family: var(--ifm-font-family-monospace);
+}
+
+/* Enhanced code block styling */
+.docusaurus-highlight-code-line {
+  background-color: rgba(0, 0, 0, 0.1);
+  display: block;
+  margin: 0 calc(-1 * var(--ifm-pre-padding));
+  padding: 0 var(--ifm-pre-padding);
+}
+
+[data-theme='dark'] .docusaurus-highlight-code-line {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+/* Educational callout boxes */
+.callout-hint {
+  border-left: 4px solid var(--ifm-color-success);
+  background-color: var(--edu-success);
+  border: 1px solid var(--edu-success-border);
+  padding: 16px;
+  margin: 16px 0;
+  border-radius: 4px;
+}
+
+.callout-warning {
+  border-left: 4px solid var(--ifm-color-warning);
+  background-color: var(--edu-warning);
+  border: 1px solid var(--edu-warning-border);
+  padding: 16px;
+  margin: 16px 0;
+  border-radius: 4px;
+}
+
+.callout-important {
+  border-left: 4px solid var(--ifm-color-danger);
+  background-color: var(--edu-danger);
+  border: 1px solid var(--edu-danger-border);
+  padding: 16px;
+  margin: 16px 0;
+  border-radius: 4px;
+}
+
+/* Responsive design for educational content */
+@media (max-width: 996px) {
+  .hero__title {
+    font-size: 2rem;
+  }
+
+  .hero__subtitle {
+    font-size: 1.2rem;
+  }
+}
+
+/* Custom styling for robotics diagrams and images */
+.robotics-diagram {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px 0;
+  text-align: center;
+}
+
+.robotics-diagram img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Lab exercise styling */
+.lab-exercise {
+  border: 2px dashed var(--ifm-color-primary);
+  background-color: var(--ifm-color-emphasis-100);
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.lab-exercise h3 {
+  color: var(--ifm-color-primary);
+  margin-top: 0;
+}
+
+/* Step-by-step instructions styling */
+.steps-container {
+  counter-reset: step-counter;
+  list-style: none;
+  padding-left: 0;
+}
+
+.steps-container li {
+  counter-increment: step-counter;
+  position: relative;
+  padding-left: 40px;
+  margin-bottom: 20px;
+}
+
+.steps-container li::before {
+  content: counter(step-counter);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 28px;
+  height: 28px;
+  background-color: var(--ifm-color-primary);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 14px;
+}
