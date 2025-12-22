@@ -16,15 +16,72 @@
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(26, 115, 232, 0.1);
 
-  /* Educational specific colors */
+  /* Enhanced color palette for accessibility (WCAG 2.1 AA compliance) */
+  --ifm-color-primary-contrast-background: #e8f0fe; /* Light blue background for contrast */
+  --ifm-color-secondary: #5f6368; /* Accessible secondary color */
+  --ifm-color-secondary-dark: #3c4043;
+  --ifm-color-success: #0f9d58; /* Green with better contrast */
+  --ifm-color-success-dark: #0b8043;
+  --ifm-color-info: #4285f4; /* Blue with good contrast */
+  --ifm-color-warning: #f4b400; /* Yellow/orange with better contrast */
+  --ifm-color-warning-dark: #e09000;
+  --ifm-color-danger: #d93025; /* Red with better contrast */
+  --ifm-color-danger-dark: #b00020;
+
+  /* Educational specific colors with improved accessibility */
   --edu-info: #d1ecf1;
-  --edu-info-border: #bee5eb;
+  --edu-info-border: #126c82; /* Darker border for better contrast */
   --edu-warning: #fff3cd;
-  --edu-warning-border: #ffeaa7;
+  --edu-warning-border: #e0a800; /* Better contrast border */
   --edu-success: #d4edda;
-  --edu-success-border: #c3e6cb;
+  --edu-success-border: #2b542c; /* Better contrast border */
   --edu-danger: #f8d7da;
-  --edu-danger-border: #f5c6cb;
+  --edu-danger-border: #c82333; /* Better contrast border */
+
+  /* Enhanced text colors for better readability */
+  --ifm-color-emphasis-0: #000000;
+  --ifm-color-emphasis-100: #1a1a1a;
+  --ifm-color-emphasis-200: #333333;
+  --ifm-color-emphasis-300: #4d4d4d;
+  --ifm-color-emphasis-400: #666666;
+  --ifm-color-emphasis-500: #7f7f7f;
+  --ifm-color-emphasis-600: #999999;
+  --ifm-color-emphasis-700: #b3b3b3;
+  --ifm-color-emphasis-800: #cccccc;
+  --ifm-color-emphasis-900: #e6e6e6;
+  --ifm-color-emphasis-1000: #ffffff;
+
+  /* Enhanced background colors */
+  --ifm-background-color: #ffffff;
+  --ifm-background-surface-color: #ffffff;
+
+  /* Spacing scale for consistent layout */
+  --ifm-spacing-scale: 1.25;
+  --ifm-spacing-unit: 1rem;
+
+  /* Typography enhancements */
+  --ifm-font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --ifm-font-size-base: 16px;
+  --ifm-line-height-base: 1.6;
+  --ifm-heading-font-weight: 600;
+
+  /* Border radius for modern look */
+  --ifm-global-radius: 8px;
+  --ifm-card-border-radius: var(--ifm-global-radius);
+  --ifm-pagination-nav-border-radius: var(--ifm-global-radius);
+}
+
+/* Responsive font sizes for better readability across devices */
+@media (min-width: 768px) {
+  :root {
+    --ifm-font-size-base: 17px;
+  }
+}
+
+@media (min-width: 1200px) {
+  :root {
+    --ifm-font-size-base: 18px;
+  }
 }
 
 /* Dark mode for educational theme */
@@ -38,15 +95,281 @@
   --ifm-color-primary-lightest: #d0e7fe;
   --docusaurus-highlighted-code-line-bg: rgba(26, 115, 232, 0.3);
 
-  /* Dark mode educational colors */
+  /* Enhanced dark mode color palette for accessibility */
+  --ifm-color-primary-contrast-background: #1a232f; /* Dark blue background for contrast */
+  --ifm-color-secondary: #9aa0a6; /* Accessible secondary color in dark mode */
+  --ifm-color-secondary-dark: #bdc1c6;
+  --ifm-color-success: #34a853; /* Green with better contrast in dark mode */
+  --ifm-color-success-dark: #137333;
+  --ifm-color-info: #4285f4; /* Blue with good contrast */
+  --ifm-color-warning: #fbbc04; /* Yellow/orange with better contrast in dark mode */
+  --ifm-color-warning-dark: #e09000;
+  --ifm-color-danger: #ea4335; /* Red with better contrast in dark mode */
+  --ifm-color-danger-dark: #d93025;
+
+  /* Dark mode educational colors with improved accessibility */
   --edu-info: #1a3c4d;
-  --edu-info-border: #2a5a7a;
+  --edu-info-border: #4285f4; /* Brighter border for better contrast in dark mode */
   --edu-warning: #5c4c1d;
-  --edu-warning-border: #7a6429;
+  --edu-warning-border: #fbbc04; /* Brighter border for better contrast in dark mode */
   --edu-success: #2a4d34;
-  --edu-success-border: #3a6a47;
+  --edu-success-border: #34a853; /* Brighter border for better contrast in dark mode */
   --edu-danger: #5c2a2d;
-  --edu-danger-border: #7a3a3c;
+  --edu-danger-border: #ea4335; /* Brighter border for better contrast in dark mode */
+
+  /* Enhanced dark mode text colors for better readability */
+  --ifm-color-emphasis-0: #ffffff;
+  --ifm-color-emphasis-100: #e6e6e6;
+  --ifm-color-emphasis-200: #cccccc;
+  --ifm-color-emphasis-300: #b3b3b3;
+  --ifm-color-emphasis-400: #999999;
+  --ifm-color-emphasis-500: #7f7f7f;
+  --ifm-color-emphasis-600: #666666;
+  --ifm-color-emphasis-700: #4d4d4d;
+  --ifm-color-emphasis-800: #333333;
+  --ifm-color-emphasis-900: #1a1a1a;
+  --ifm-color-emphasis-1000: #000000;
+
+  /* Enhanced dark mode background colors */
+  --ifm-background-color: #1a1d24;
+  --ifm-background-surface-color: #1f242a;
+}
+
+/* Enhanced typography system for better readability */
+/* Heading hierarchy with appropriate font sizes and weights */
+h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  font-weight: var(--ifm-heading-font-weight);
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+  line-height: 1.25;
+  font-weight: var(--ifm-heading-font-weight);
+  margin-bottom: 1.25rem;
+  margin-top: 2rem;
+}
+
+h3 {
+  font-size: 1.75rem;
+  line-height: 1.3;
+  font-weight: var(--ifm-heading-font-weight);
+  margin-bottom: 1rem;
+  margin-top: 1.75rem;
+}
+
+h4 {
+  font-size: 1.5rem;
+  line-height: 1.35;
+  font-weight: var(--ifm-heading-font-weight);
+  margin-bottom: 0.875rem;
+  margin-top: 1.5rem;
+}
+
+h5 {
+  font-size: 1.25rem;
+  line-height: 1.4;
+  font-weight: var(--ifm-heading-font-weight);
+  margin-bottom: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+h6 {
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: var(--ifm-heading-font-weight);
+  margin-bottom: 0.5rem;
+  margin-top: 1rem;
+}
+
+/* Body text with improved readability */
+p {
+  font-size: var(--ifm-font-size-base);
+  line-height: var(--ifm-line-height-base);
+  margin-bottom: 1rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+/* Enhanced code block presentation with improved syntax highlighting */
+/* Inline code styling */
+code {
+  font-size: 0.875em; /* Slightly smaller than body text */
+  line-height: var(--ifm-line-height-base);
+  background-color: var(--ifm-color-emphasis-100);
+  padding: 2px 6px;
+  border-radius: var(--ifm-global-radius);
+  font-family: var(--ifm-font-family-monospace);
+}
+
+[data-theme='dark'] code {
+  background-color: var(--ifm-color-emphasis-200);
+}
+
+/* Code block styling with better syntax highlighting */
+pre {
+  border-radius: var(--ifm-global-radius);
+  overflow-x: auto;
+  padding: 1rem;
+  margin: 1rem 0;
+  background-color: var(--ifm-color-emphasis-75);
+  border: 1px solid var(--ifm-color-emphasis-200);
+  box-shadow: inset 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+[data-theme='dark'] pre {
+  background-color: var(--ifm-color-emphasis-300);
+  border-color: var(--ifm-color-emphasis-400);
+}
+
+pre code {
+  font-size: 0.85em; /* Even smaller for code blocks */
+  line-height: 1.45;
+  background: none;
+  padding: 0;
+  border-radius: 0;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+/* Enhanced syntax highlighting container */
+.prism-code {
+  font-size: 0.85em;
+  line-height: 1.45;
+  padding: 1rem !important;
+  border-radius: var(--ifm-global-radius);
+}
+
+/* Line highlighting in code blocks */
+.docusaurus-highlight-code-line {
+  background-color: rgba(0, 0, 0, 0.1);
+  display: block;
+  margin: 0 calc(-1 * var(--ifm-pre-padding));
+  padding: 0 var(--ifm-pre-padding);
+  border-left: 3px solid var(--ifm-color-primary);
+}
+
+[data-theme='dark'] .docusaurus-highlight-code-line {
+  background-color: rgba(0, 0, 0, 0.3);
+  border-left-color: var(--ifm-color-primary-light);
+}
+
+/* Copy button styling for code blocks */
+.theme-code-block {
+  position: relative;
+}
+
+.button-code-copy {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  opacity: 0.5;
+  transition: opacity 0.2s ease;
+  background-color: var(--ifm-color-emphasis-200);
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: var(--ifm-global-radius);
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+}
+
+.button-code-copy:hover {
+  opacity: 1;
+  background-color: var(--ifm-color-emphasis-300);
+}
+
+[data-theme='dark'] .button-code-copy {
+  background-color: var(--ifm-color-emphasis-400);
+  border-color: var(--ifm-color-emphasis-500);
+}
+
+/* Blockquote styling */
+blockquote {
+  margin: 1.5rem 0;
+  padding: 1rem 1.5rem;
+  border-left: 4px solid var(--ifm-color-primary);
+  background-color: var(--ifm-color-emphasis-100);
+  color: var(--ifm-color-emphasis-800);
+  font-style: italic;
+}
+
+[data-theme='dark'] blockquote {
+  background-color: var(--ifm-color-emphasis-200);
+  color: var(--ifm-color-emphasis-600);
+}
+
+/* Enhanced admonition (note/warning) component styling */
+.admonition {
+  border-left-width: 4px;
+  border-radius: 0 4px 4px 0;
+  margin: 1.5rem 0;
+  padding: 1rem 1rem 1rem 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.admonition__icon {
+  display: inline-block;
+  margin-right: 0.5rem;
+  vertical-align: middle;
+}
+
+.admonition__icon svg {
+  vertical-align: text-bottom;
+}
+
+.admonition__heading {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.admonition__content {
+  margin-bottom: 0;
+}
+
+.admonition--note {
+  border-left-color: var(--ifm-color-info);
+  background-color: color-mix(in srgb, var(--ifm-color-info), transparent 95%);
+}
+
+[data-theme='dark'] .admonition--note {
+  background-color: color-mix(in srgb, var(--ifm-color-info), transparent 90%);
+}
+
+.admonition--tip {
+  border-left-color: var(--ifm-color-success);
+  background-color: color-mix(in srgb, var(--ifm-color-success), transparent 95%);
+}
+
+[data-theme='dark'] .admonition--tip {
+  background-color: color-mix(in srgb, var(--ifm-color-success), transparent 90%);
+}
+
+.admonition--caution {
+  border-left-color: var(--ifm-color-warning);
+  background-color: color-mix(in srgb, var(--ifm-color-warning), transparent 95%);
+}
+
+[data-theme='dark'] .admonition--caution {
+  background-color: color-mix(in srgb, var(--ifm-color-warning), transparent 90%);
+}
+
+.admonition--danger {
+  border-left-color: var(--ifm-color-danger);
+  background-color: color-mix(in srgb, var(--ifm-color-danger), transparent 95%);
+}
+
+[data-theme='dark'] .admonition--danger {
+  background-color: color-mix(in srgb, var(--ifm-color-danger), transparent 90%);
+}
+
+.admonition--info {
+  border-left-color: var(--ifm-color-primary);
+  background-color: color-mix(in srgb, var(--ifm-color-primary), transparent 95%);
+}
+
+[data-theme='dark'] .admonition--info {
+  background-color: color-mix(in srgb, var(--ifm-color-primary), transparent 90%);
 }
 
 /* Custom styling for educational elements */
@@ -109,6 +432,110 @@
   border-radius: 4px;
 }
 
+/* Responsive breakpoints for mobile, tablet, and desktop */
+/* Mobile first approach with standard breakpoints */
+:root {
+  --ifm-breakpoint-xs: 0;
+  --ifm-breakpoint-sm: 576px;
+  --ifm-breakpoint-md: 768px;
+  --ifm-breakpoint-lg: 996px;
+  --ifm-breakpoint-xl: 1200px;
+  --ifm-breakpoint-xxl: 1400px;
+}
+
+/* Mobile specific adjustments */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+  }
+
+  h4 {
+    font-size: 1.25rem;
+  }
+
+  .hero__title {
+    font-size: 2rem;
+  }
+
+  .hero__subtitle {
+    font-size: 1.2rem;
+  }
+
+  /* Adjust spacing for smaller screens */
+  .container {
+    padding: 0 1rem;
+  }
+
+  /* Adjust code blocks for mobile */
+  pre {
+    border-radius: var(--ifm-global-radius);
+    margin: 1rem -1rem; /* Account for container padding */
+    padding: 1rem;
+  }
+
+  /* Adjust sidebar for mobile */
+  .menu {
+    font-size: 0.9rem;
+  }
+}
+
+/* Tablet adjustments */
+@media (min-width: 768px) and (max-width: 996px) {
+  h1 {
+    font-size: 2.25rem;
+  }
+
+  h2 {
+    font-size: 1.875rem;
+  }
+
+  .hero__title {
+    font-size: 2.25rem;
+  }
+
+  .hero__subtitle {
+    font-size: 1.3rem;
+  }
+}
+
+/* Desktop adjustments */
+@media (min-width: 996px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  h2 {
+    font-size: 2rem;
+  }
+
+  .hero__title {
+    font-size: 2.5rem;
+  }
+
+  .hero__subtitle {
+    font-size: 1.4rem;
+  }
+}
+
+/* Large desktop adjustments */
+@media (min-width: 1200px) {
+  h1 {
+    font-size: 2.75rem;
+  }
+
+  h2 {
+    font-size: 2.25rem;
+  }
+}
+
 /* Responsive design for educational content */
 @media (max-width: 996px) {
   .hero__title {
@@ -117,6 +544,23 @@
 
   .hero__subtitle {
     font-size: 1.2rem;
+  }
+}
+
+/* Responsive adjustments for code blocks */
+@media (max-width: 768px) {
+  code {
+    font-size: 0.8em;
+  }
+
+  pre code {
+    font-size: 0.8em;
+  }
+
+  /* Make sure code blocks are scrollable on mobile */
+  pre {
+    overflow-x: auto;
+    white-space: pre;
   }
 }
 
@@ -177,4 +621,273 @@
   justify-content: center;
   font-weight: bold;
   font-size: 14px;
+}
+
+/* Accessibility enhancements */
+/* Focus indicators for keyboard navigation */
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus,
+[tabindex]:focus {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+  border-radius: var(--ifm-global-radius);
+}
+
+/* Skip to content link for screen readers */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.sr-only.focusable:active,
+.sr-only.focusable:focus {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+}
+
+/* Focus styles for interactive elements */
+.menu__list-item a:focus,
+.navbar__item:focus,
+.button:focus {
+  box-shadow: 0 0 0 2px var(--ifm-color-primary);
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  :root {
+    --ifm-color-emphasis-300: #000000;
+    --ifm-color-emphasis-700: #000000;
+  }
+
+  .navbar {
+    border-bottom: 1px solid var(--ifm-color-emphasis-300);
+  }
+
+  .menu {
+    border-right: 1px solid var(--ifm-color-emphasis-300);
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Performance optimizations */
+/* Optimize rendering for better performance */
+* {
+  box-sizing: border-box;
+}
+
+/* Optimize images */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Optimize animations for performance */
+@media (prefers-reduced-motion: no-preference) {
+  * {
+    animation-duration: 0.25s;
+    transition: all 0.2s ease;
+  }
+}
+
+/* Optimize scrolling performance */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Better contrast for admonitions in light/dark mode */
+.admonition {
+  border-left-width: 4px;
+  border-radius: 0 4px 4px 0;
+}
+
+.admonition--note {
+  border-left-color: var(--ifm-color-info);
+}
+
+.admonition--tip {
+  border-left-color: var(--ifm-color-success);
+}
+
+.admonition--caution {
+  border-left-color: var(--ifm-color-warning);
+}
+
+.admonition--danger {
+  border-left-color: var(--ifm-color-danger);
+}
+
+.admonition--info {
+  border-left-color: var(--ifm-color-primary);
+}
+
+/* Enhanced navigation sidebar styling */
+/* Clear visual indicators for navigation hierarchy */
+.menu__list {
+  padding-left: 0;
+}
+
+.menu__list-item {
+  margin-bottom: 0.25rem;
+}
+
+.menu__list-item:not(:first-child) {
+  margin-top: 0;
+}
+
+.menu__list-item-collapsible {
+  border-radius: var(--ifm-global-radius);
+  margin-bottom: 0.125rem;
+}
+
+.menu__list-item-collapsible:hover {
+  background-color: var(--ifm-color-emphasis-100);
+}
+
+[data-theme='dark'] .menu__list-item-collapsible:hover {
+  background-color: var(--ifm-color-emphasis-200);
+}
+
+.menu__list-item-collapsible .menu__link--sublist {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 0.75rem;
+}
+
+.menu__list-item-collapsible .menu__link--sublist::after {
+  content: '';
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 5px solid currentColor;
+  transform: rotate(0deg);
+  transition: transform var(--ifm-transition-fast) linear;
+  margin-left: 0.25rem;
+}
+
+.menu__list-item-collapsible .menu__link--sublist.menu__link--active::after {
+  transform: rotate(0deg);
+}
+
+.menu__list-item-collapsible .menu__link--sublist[aria-expanded="true"]::after {
+  transform: rotate(180deg);
+}
+
+/* Enhanced link styling in sidebar */
+.menu__link {
+  border-radius: var(--ifm-global-radius);
+  margin: 0.125rem 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid transparent;
+}
+
+.menu__link--active:not(.menu__link--sublist) {
+  background-color: var(--ifm-color-primary-contrast-background);
+  border-color: var(--ifm-color-primary);
+  font-weight: 500;
+}
+
+[data-theme='dark'] .menu__link--active:not(.menu__link--sublist) {
+  background-color: color-mix(in srgb, var(--ifm-color-primary), transparent 85%);
+  border-color: var(--ifm-color-primary-light);
+}
+
+/* Visual hierarchy for nested items */
+.menu .menu .menu__list-item {
+  margin-left: 1rem;
+}
+
+.menu .menu .menu .menu__list-item {
+  margin-left: 1.5rem;
+}
+
+.menu .menu .menu .menu .menu__list-item {
+  margin-left: 2rem;
+}
+
+/* Enhanced category headers */
+.menu__list-item-collapsible .menu__link--sublist {
+  font-weight: 600;
+  color: var(--ifm-color-emphasis-900);
+  background-color: var(--ifm-color-emphasis-50);
+  border-radius: var(--ifm-global-radius);
+  margin: 0.25rem 0;
+}
+
+[data-theme='dark'] .menu__list-item-collapsible .menu__link--sublist {
+  color: var(--ifm-color-emphasis-100);
+  background-color: var(--ifm-color-emphasis-300);
+}
+
+/* Breadcrumb navigation styling */
+.navbar__item {
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--ifm-global-radius);
+}
+
+.navbar__item:hover {
+  background-color: var(--ifm-color-emphasis-100);
+}
+
+[data-theme='dark'] .navbar__item:hover {
+  background-color: var(--ifm-color-emphasis-200);
+}
+
+/* Next/previous navigation styling */
+.pagination-nav__link {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: var(--ifm-global-radius);
+  transition: all var(--ifm-transition-fast) ease;
+}
+
+.pagination-nav__link:hover {
+  border-color: var(--ifm-color-primary);
+  text-decoration: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] .pagination-nav__link {
+  border-color: var(--ifm-color-emphasis-400);
+}
+
+/* Quick links styling */
+.quick-links {
+  background-color: var(--ifm-color-emphasis-50);
+  border-radius: var(--ifm-global-radius);
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+[data-theme='dark'] .quick-links {
+  background-color: var(--ifm-color-emphasis-200);
+}
+
+.quick-links h3 {
+  margin-top: 0;
+  color: var(--ifm-color-primary);
 }

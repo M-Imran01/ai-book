@@ -86,7 +86,7 @@ Each action is executed as a ROS 2 action server/client pattern.
 
 ### 6. Performance Benchmarks
 
-- Task completion rate: &gt;90%
+- Task completion rate: >90%
 - Response time: &lt;5 seconds for simple commands
 - Navigation accuracy: &lt;5cm error
-- Object recognition accuracy: &gt;95%
+- Object recognition accuracy: >95%
